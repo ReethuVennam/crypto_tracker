@@ -1,0 +1,33 @@
+# Maven / Java
+target/
+*.log
+*.log.gz
+*.class
+*.jar
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# temporary files
+*.tmp
+*.swp
+
+# local environment
+.env
+
+# build outputs for frontend
+crypto-trader-frontend/build/
+crypto-trader-frontend/node_modules/
