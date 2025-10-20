@@ -1,0 +1,60 @@
+2025-10-16 09:31:15.533 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for polkadot: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd
+2025-10-16 09:31:15.695 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for chainlink: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd
+2025-10-16 09:31:15.840 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for litecoin: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd
+2025-10-16 09:31:41.661 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for bitcoin: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd
+2025-10-16 09:31:41.876 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for ethereum: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd
+2025-10-16 09:31:42.324 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for binancecoin: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd
+2025-10-16 09:31:42.465 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for cardano: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd
+2025-10-16 09:31:42.725 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for solana: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd
+2025-10-16 09:31:43.196 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for polkadot: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd
+2025-10-16 09:31:43.652 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for chainlink: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd
+2025-10-16 09:31:43.822 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for litecoin: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd
+2025-10-16 09:45:57.754 [main] ERROR com.crypto.trader.CryptoTraderApplication - Error starting console application: No line found
+java.util.NoSuchElementException: No line found
+	at java.base/java.util.Scanner.nextLine(Scanner.java:1660) ~[?:?]
+	at com.crypto.trader.controller.ConsoleController.getIntInput(ConsoleController.java:238) ~[classes/:?]
+	at com.crypto.trader.controller.ConsoleController.startConsole(ConsoleController.java:39) ~[classes/:?]
+	at com.crypto.trader.CryptoTraderApplication.run(CryptoTraderApplication.java:28) ~[classes/:?]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:786) ~[spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:770) ~[spring-boot-3.2.0.jar:3.2.0]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) [?:?]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) [?:?]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) [?:?]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) [?:?]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) [?:?]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) [?:?]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) [?:?]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) [?:?]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:765) [spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:330) [spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) [spring-boot-3.2.0.jar:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331) [spring-boot-3.2.0.jar:3.2.0]
+	at com.crypto.trader.CryptoTraderApplication.main(CryptoTraderApplication.java:21) [classes/:?]
+2025-10-20 17:40:52.255 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for polkadot: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd
+2025-10-20 17:40:52.394 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for chainlink: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd
+2025-10-20 17:40:52.533 [main] ERROR com.crypto.trader.service.CryptoPriceService - Error fetching price for litecoin: 429 Too Many Requests from GET https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd
+2025-10-20 18:02:15.265 [main] ERROR com.crypto.trader.CryptoTraderApplication - Error starting console application: No line found
+java.util.NoSuchElementException: No line found
+	at java.base/java.util.Scanner.nextLine(Scanner.java:1660) ~[?:?]
+	at com.crypto.trader.controller.ConsoleController.startConsole(ConsoleController.java:169) ~[!/:0.0.1-SNAPSHOT]
+	at com.crypto.trader.CryptoTraderApplication.run(CryptoTraderApplication.java:28) ~[!/:0.0.1-SNAPSHOT]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:786) ~[spring-boot-3.2.0.jar!/:3.2.0]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:770) ~[spring-boot-3.2.0.jar!/:3.2.0]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) [?:?]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) [?:?]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) [?:?]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) [?:?]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) [?:?]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) [?:?]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) [?:?]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) [?:?]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:765) [spring-boot-3.2.0.jar!/:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:330) [spring-boot-3.2.0.jar!/:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) [spring-boot-3.2.0.jar!/:3.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331) [spring-boot-3.2.0.jar!/:3.2.0]
+	at com.crypto.trader.CryptoTraderApplication.main(CryptoTraderApplication.java:21) [!/:0.0.1-SNAPSHOT]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:91) [crypto-trader-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:53) [crypto-trader-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]
+	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:58) [crypto-trader-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]
